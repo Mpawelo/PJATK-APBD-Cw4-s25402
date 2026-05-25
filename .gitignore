@@ -1,6 +1,12 @@
-bin/
-obj/
-/packages/
-riderModule.iml
-/_ReSharper.Caches/
+[Bb]in/
+[Oo]bj/
+
 .idea/
+.vscode/
+*.user
+*.suo
+
+*.mdf
+*.ldf
+*.ndf
+*.db
