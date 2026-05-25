@@ -1,0 +1,6 @@
+@PcManager_HostAddress = http://localhost:5154
+
+GET {{PcManager_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
